@@ -1,23 +1,22 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: gold;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+    text-align: center;
 }
 
 #main-title {
     font-size: 30px;
-    font-weight: 1000;
+    font-weight: 700;
     font-style: italic;
-    letter-spacing: 5px;
-    text-align: center;
-    color: green;
-    text-decoration: underline;
+   text-decoration: underline; 
+   letter-spacing: 2px;
+   color: red;
 }
-
-.sub-paragraph{
-    font-size: 20px;
-    font-weight: 600;
+.sub-paragraph {
+    font-size: 25px;
+    font-weight: 800;
     font-style: normal;
-    letter-spacing: 2px;
-    text-align: center;
-    color: brown;
+    text-decoration: none;
+    letter-spacing: 1px;
+    color: green;
 }
